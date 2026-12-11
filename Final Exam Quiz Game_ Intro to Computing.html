@@ -1,0 +1,210 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Final Exam Quiz Game: Intro to Computing</title>
+<meta name="claude:search" content="A review quiz game for Introduction to Computing covering communication and networks, the Internet and the Web, and privacy and security. Pick a lesson, answer multiple-choice questions, and missed items come back until mastered.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1fb;--card:#fff;--ink:#17163a;--mut:#5b5a7d;--ac:#a3138f;--ok:#137a4a;--no:#b8262b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#100b2b;--card:#1d1642;--ink:#f3f0ff;--mut:#b3acd6;--ac:#ff79e8;--ok:#5fe0a0;--no:#ff8b8f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#100b2b;--card:#1d1642;--ink:#f3f0ff;--mut:#b3acd6;--ac:#ff79e8;--ok:#5fe0a0;--no:#ff8b8f;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Atkinson Hyperlegible',system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:20px 16px}
+h1,h2,.s{font-family:'Chakra Petch',system-ui,sans-serif;line-height:1.2}h1{color:var(--ac);font-size:2rem}h2{font-size:1.3rem}
+button{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:2px solid transparent;border-radius:10px;padding:13px 15px;margin:9px 0;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ac)}button:hover:enabled{border-color:var(--ac)}
+.ok{border-color:var(--ok)!important;color:var(--ok);font-weight:700}.no{border-color:var(--no)!important;color:var(--no)}
+.bar{height:8px;background:var(--card);border-radius:4px}.bar i{display:block;height:8px;background:var(--ac);border-radius:4px}
+.m{color:var(--mut);display:flex;justify-content:space-between;gap:8px}
+</style></head><body><main id="app"></main>
+<script>
+const D=[];
+function G(l,t){D.push([l,t.trim().split('\n').map(x=>x.split('|'))])}
+/* answer|question */
+G(3,`Communication|The exchange of information between two or more things, such as people, devices or organizations
+Communication channel|Connection between transmitter and receiver where data is transmitted; also called transmission media
+Sender|In the communication model, the source of the message
+Encoding|In the communication model, the step before the message enters the channel
+Channel|In the communication model, the part that Noise affects
+Decoding|In the communication model, the step before the message reaches the recipient
+Feedback|In the communication model, what goes from the recipient back to the sender`);
+G(3,`Guided (bounded) media|Devices are directly connected by wires or physical media; mostly used in LAN
+Unguided (unbounded) media|Devices communicate through air or space using radio, microwave or infrared
+Twisted pair wire|Most commonly used medium in LAN; copper wires twisted to reduce noise; used in telephone lines
+Coaxial cable|Cable used for television; solid copper core with insulation and copper mesh; 80 times the bandwidth of twisted pair
+Fiber optics|Light pulse media; thin glass core thinner than a human hair
+Microwave system|Radio waves for high-speed voice and data, sent station to station through the air
+Communication satellite|Space station about 22,300 miles above earth that amplifies and retransmits signals
+Broadcast radio|Needs a transmitter and a receiver with an antenna; covers long and short distances`);
+G(3,`Switch|Links devices in one network and forwards data using addresses instead of broadcasting
+Hub|Basic device with no intelligence that sends data to all ports
+Network Interface Card (NIC)|Wired or wireless hardware, like an Ethernet port or Wi-Fi adapter, that enables a device to connect
+IoT devices|Internet-connected objects such as smart sensors and agricultural monitors
+Smartphones/Tablets|Mobile devices with cellular or Wi-Fi, used for video calls and apps
+Connection devices|Hardware that lets computers and gadgets link and share data over a network
+Network card (the slide titled "Network Cable")|Adapter such as a PC card or USB adapter giving network access to a device that has none`);
+G(3,`Data transmission|Sending digital or analog data over a medium from one device to another
+Serial transmission|Data sent bit by bit over a single channel; simple and reliable over long distances
+Parallel transmission|Multiple bits sent at once over multiple channels; prone to crosstalk
+Packet switching|Data divided into packets, sent independently and reassembled; basis of the internet
+Circuit switching|A dedicated path is set up before sending; used in traditional telephone networks
+Wireless transmission|Uses electromagnetic waves (Wi-Fi, Bluetooth, cellular, satellite)
+Multiplexing|MUX and DEMUX let n channels share 1 link (see the slide diagram)
+Data representation|First part of transmission format: putting information into binary 0s and 1s
+Data encoding|Transforms raw data into a format suitable for transmission`);
+G(3,`Bandwidth, latency and error rate|Key factors that affect transmission speed and accuracy
+Synchronous or asynchronous|Data transfer can be either of these two
+Bit|Smallest unit of data; one binary digit
+Byte|A group of 8 bits
+Packet|Data unit with a header (metadata) and a payload
+ASCII|Character encoding standard using 7 or 8 bits
+Unicode|Encoding that supports characters from writing systems worldwide
+Binary encoding|Represents data directly as sequences of binary digits`);
+G(3,`TCP/IP|Protocol suite that ensures reliable, ordered delivery of packets over the internet
+HTTP|Protocol for requesting and responding to hypermedia such as web pages
+FTP|Protocol for transferring files between client and server
+SMTP|Simple Mail Transfer Protocol, an application-layer protocol
+IP layer|Delivers packets from source host to destination host using IP addresses
+TCP layer|Provides reliable, ordered, error-checked delivery of a byte stream between applications
+Application protocol layer|Layer containing HTTP, FTP and SMTP`);
+G(3,`LAN|Connects devices in a limited area like a home, office or school; cost-effective and fast
+MAN|Connects multiple LANs across a city
+WAN|Spans countries or continents; the internet is the largest one
+PAN|Short-range network of personal devices: Bluetooth, USB, smartwatch, earbuds
+WLAN|Wireless LAN using Wi-Fi access points
+CAN|Connects LANs across buildings in a university or institution
+VPN|Secure private connection over the internet using encryption
+SAN|Dedicated high-speed network connecting servers to storage devices
+EPN|Private network of an organization connecting its offices through dedicated channels
+HAN|Connects smart TVs, consoles, laptops and IoT devices inside a house`);
+G(3,`Network architecture|Blueprint of a network's layout, protocols and connectivity; includes services like DHCP and DNS
+Internet architecture|Global structure and protocols that let all networks work together as the internet
+Network topology|Physical or logical layout of devices on a network
+Bus topology|All devices connect to one central cable called the backbone
+Mesh topology|Every node connects to every other node; robust with many paths
+Star topology|Every device connects directly to a central switch, hub or router
+Hybrid topology|Combines two or more different topologies
+Peer-to-peer (P2P)|Nodes share resources without a central server
+Tree (hierarchical) topology|Combines star and bus in multiple levels`);
+G(3,`Over 5.5 billion|According to ITU statistics, how many people use the internet?
+80 times|How much higher is coaxial cable bandwidth than twisted pair?
+22,300 miles|How far above the earth is the communication satellite?
+8 bits|How many bits make one byte?`);
+G(4,`Internet|A global wide area network connecting computer systems across the world
+Backbone|The high-bandwidth data lines of the Internet
+ISP|The middleman between you and the Internet
+Broadband|Access type most ISPs offer through cable, DSL or fiber
+Internet of Things|Turns appliances and home systems into "smart" devices
+Dial-up modem|How most people connected in the early days of the Internet
+DSL and cable modems|Gave users "always-on" connections
+Wi-Fi router|Provides a public wireless signal but is still connected to an ISP`);
+G(4,`Web|Collection of billions of webpages viewed with a browser; a subset of the Internet
+Email|Most common method of sending and receiving messages online
+Social media|Websites and apps for sharing comments, photos and videos
+Online gaming|Playing with and against others over the Internet
+Software updates|Operating system and application improvements downloaded online
+SSH|Connection type carried by the Internet, listed with FTP and email`);
+G(4,`DSL (Digital Subscriber Line)|Transfers digital signals over standard telephone lines
+SDSL|DSL with equal upstream and downstream speeds
+ADSL|DSL with much faster downstream than upstream
+DSL modem|Device the DSL ISP gives you, connected to a router or computer
+Splitter and filters|Items in a DSL kit used with landline phones`);
+G(4,`URL|Text string that identifies a website or resource, including protocol, domain and path
+Domain name|Unique name that identifies a website, e.g. techterms.com
+HTTPS|Secure successor of HTTP
+HTML|Markup language for the content of web pages
+CSS|Used for formatting the text and style of web pages
+JavaScript|Adds interactive elements to web pages
+Hyperlinks|Clickable items for moving between pages and websites
+Address bar|Part of the browser where the domain name appears
+Domain suffix|The .com, .net or .org part of a domain name`);
+G(4,`.com|Suffix typically used by commercial websites
+.org|Suffix often used by non-profit organizations
+.dk|Country code of Denmark
+.se|Country code of Sweden
+.net|The third suffix example, besides .com and .org`);
+G(4,`It becomes available for others to buy|What happens to a domain you stop renewing?
+It is not part of the domain name|What is true about "www"?
+Common-word names are mostly taken|What is the "bad news" about domain names?
+Cheap, and anyone can register one|What is the "good news" about domain names?`);
+G(5,`Computer security|Protecting computers, networks and data from theft, damage and unauthorized access
+Confidentiality|Only authorized people can see the data
+Integrity|Data stays accurate and is not changed by others
+Availability|Systems and data are ready when needed (portal works on enrollment day)
+Privacy|Your right to control who collects, sees and uses your personal information
+Ethics|Choosing what is right and fair, even when no law forces you
+Green computing|Using technology in ways that save energy and reduce waste`);
+G(5,`Virus|Attaches to files and spreads when you open them
+Worm|Copies itself across networks without your help
+Trojan horse|Looks like useful software but hides harmful code
+Ransomware|Locks your files and demands payment
+Spyware|Secretly records what you type and do
+Phishing|Fake messages that trick you into giving information
+Smishing|Phishing by text message`);
+G(5,`Kape&Pandesal!7mB|Which is a strong password?
+Strange sender address|Red flag in "support@yourbank-alerts.net"
+Urgent threat to scare you|Red flag in "URGENT! Account will be closed"
+Generic greeting|Red flag in "Dear Customer"
+Suspicious link|Red flag in "yourbank-secure.verify-now.xyz/login"
+12 or more characters|Recommended password length
+Type the real website yourself|Safest thing to do instead of clicking an email link`);
+G(5,`Don't click or reply; delete, block and report|A text says you won PHP 50,000 and asks for your Facebook password. What do you do?
+Change password, turn on 2FA, log out other devices|You already clicked a phishing link. What now?
+Two-factor authentication|Safeguard that adds a second login check
+Firewall|Safeguard you keep turned on, beside antivirus
+Back up files regularly|Best way to have a copy if files are lost or locked
+Avoid logging in on public Wi-Fi|How to prevent snooping on your account in a café
+Review app permissions|How to control apps' use of camera and location
+Hide birthday year and school|Safer choice when birthday and school are visible
+Set accounts to Friends or Private|Safer choice than a public profile
+Turn location off or post later|Safer choice than tagging location on every post`);
+G(5,`RA 10173|Data Privacy Act of 2012
+RA 8293|Intellectual Property Code (copyright and piracy)
+RA 10175|Cybercrime Prevention Act (identity theft, cyber libel)
+National Privacy Commission|Agency that enforces the Data Privacy Act
+Software license|Limits what you may copy or share; read before clicking Agree
+Right to object|Data privacy right to refuse the processing of your data
+Right to access|Data privacy right to see the data held about you
+Right to correct|Data privacy right to fix wrong data about you
+Right to be informed|Data privacy right to know your data is being collected`);
+G(5,`Legal issue|Downloading a movie from a free torrent
+Ethical issue|Copying a classmate's essay
+Environmental issue|Throwing an old phone in the trash
+Health issue|Using your phone all night`);
+G(5,`Every 20 min, look 20 feet away for 20 sec|What is the 20-20-20 rule?
+Keep wrists straight and stretch|How to protect hands and wrists
+Sit upright, screen at eye level|How to protect back and neck
+Screen-time limits, no phone in bed|How to protect sleep and mind
+Rest eyes and adjust brightness|How to prevent eyestrain
+Lead and mercury|Toxic materials in old phones and PCs
+Turn off devices and use sleep mode|The "Reduce" step of green computing
+Repair, upgrade or donate|The "Reuse" step of green computing
+Bring to proper collection points|The "Recycle" step for e-waste`);
+G(5,`Cite your sources|How to give credit to others' work
+Don't spread fake news|Ethical response to an unverified viral post
+"I see it differently because..."|Best way to disagree in a group chat
+Exact place and schedule posted publicly|Why is "Room 204, 7 AM tomorrow" risky to post?
+Tracking cookies, data breaches, public Wi-Fi|Other privacy risks listed in the lesson`);
+
+const N={3:'Lesson 3: Communication and Networks',4:'Lesson 4: Internet and the Web',5:'Lesson 5: Privacy and Security'};
+const A=D.flatMap(([l,r],g)=>r.map(x=>({l,g,a:x[0],q:x[1]})));
+const app=document.getElementById('app'),mix=a=>{a=[...a];for(let i=a.length;i;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let Q,total,first,streak,best,seen;
+function el(t,c,x){const e=document.createElement(t);e.className=c;e.textContent=x;app.append(e);return e}
+function btn(x,f,c=''){const b=el('button',c,x);b.onclick=f;return b}
+function home(){app.innerHTML='';el('h1','','Final Exam Quiz Game');el('p','','Pumili ng lesson. Ang maling sagot ay babalik hanggang makuha mo.');
+for(const l of[3,4,5]){const s=A.filter(x=>x.l==l);btn(`${N[l]} (${s.length})`,()=>start(s))}
+btn(`Mock final: lahat ng ${A.length} tanong`,()=>start(A),'s');
+btn('Quick round: 30 random',()=>start(mix(A).slice(0,30)))}
+function start(s){Q=mix(s);total=Q.length;first=streak=best=0;seen=new Set;ask()}
+function ask(){app.innerHTML='';if(!Q.length)return end();const c=Q[0],done=total-new Set(Q).size;
+const m=el('div','m','');m.innerHTML=`<span>Mastered ${done}/${total}</span><span>Streak ${streak}</span>`;
+el('div','bar','').innerHTML=`<i style="width:${done/total*100}%"></i>`;
+el('h2','',c.q);
+const wrong=mix([...new Set(D[c.g][1].map(x=>x[0]))].filter(x=>x!=c.a)).slice(0,3);
+const bs=mix([c.a,...wrong]).map(o=>btn(o,()=>{const ok=o==c.a;bs.forEach(b=>{b.disabled=true;if(b.textContent==c.a)b.className='ok'});
+Q.shift();if(ok){streak++;best=Math.max(best,streak);if(!seen.has(c))first++}else{streak=0;bs[bs.findIndex(b=>b.textContent==o)].className='no';Q.splice(Math.min(5,Q.length),0,c)}
+seen.add(c);const f=el('p',ok?'ok':'',ok?'Tama!':'Mali. Tamang sagot: '+c.a);f.setAttribute('role','status');btn('Next question',ask,'s').focus()}));
+btn('Back to menu',home)}
+function end(){const p=Math.round(first/total*100);el('h1','',p+'% sa unang subok');el('p','',`${first} sa ${total} ang tama agad. Best streak: ${best}.`);el('p','',p>=90?'Handa ka na sa final!':p>=75?'Malapit na. Isa pang round.':'Basahin ulit ang slides, tapos subukan muli.');btn('Back to menu',home)}
+home();
+</script></body></html>
